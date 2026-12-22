@@ -90,9 +90,14 @@ nav ul a.active { color: var(--bg); background: var(--accent); }
 
 .hero h1 {
   font-size: clamp(3rem, 9vw, 5.8rem); font-weight: 700; line-height: 1;
-  letter-spacing: -.03em; margin: 1.4rem 0 1.4rem;
+  letter-spacing: -.03em; margin: 1.4rem 0 .6rem;
 }
-.hero h1 .grad {
+.subtitle {
+  font-family: "Space Grotesk", Inter, sans-serif; font-weight: 700;
+  font-size: clamp(1.6rem, 4.2vw, 2.8rem); line-height: 1.15; letter-spacing: -.02em;
+  margin-bottom: 1.4rem;
+}
+.grad {
   background: linear-gradient(90deg, var(--accent-2), var(--accent) 50%, var(--steel));
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
@@ -113,10 +118,7 @@ nav ul a.active { color: var(--bg); background: var(--accent); }
 
 /* Signalen längst ner i hero */
 .signal { position: absolute; left: 0; right: 0; bottom: 0; height: 180px; z-index: 1; pointer-events: none; }
-.signal svg { position: absolute; bottom: 20px; left: 0; width: 200%; height: 160px; }
-.signal .sine { stroke: var(--accent); filter: drop-shadow(0 0 6px var(--accent)); animation: scroll 9s linear infinite; }
-.signal .square { stroke: var(--steel); opacity: .7; animation: scroll 14s linear infinite; }
-@keyframes scroll { to { transform: translateX(-50%); } }
+.signal img { position: absolute; bottom: 20px; left: 0; width: 100%; height: 160px; }
 
 /* Siffror */
 .stats {
@@ -227,5 +229,5 @@ footer .small { margin-top: 3rem; font-size: .8rem; color: var(--steel); }
 .reveal.show { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
   .reveal { opacity: 1; transform: none; }
-  .signal .sine, .signal .square, .pill::before { animation: none; }
+  .pill::before { animation: none; }
 }

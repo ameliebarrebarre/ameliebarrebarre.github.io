@@ -11,7 +11,8 @@ Sidan ligger på **https://ameliebarrebarre.github.io**
 | `projets.html` | Projets |
 | `competences.html` | Outils, langues, qualités, intérêts |
 | `style.css` | Färger och utseende för alla sidor |
-| `script.js` | Signalanimationen och inladdningseffekten (behöver inte ändras) |
+| `script.js` | Inladdningseffekten när man scrollar (behöver inte ändras) |
+| `wave.svg` | Bilden med sinus- och fyrkantsvågen på startsidan |
 
 ## Så ändrar du
 
