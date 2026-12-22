@@ -11,6 +11,7 @@ Sidan ligger på **https://ameliebarrebarre.github.io**
 | `projets.html` | Projets |
 | `competences.html` | Outils, langues, qualités, intérêts |
 | `style.css` | Färger och utseende för alla sidor |
+| `script.js` | Signalanimationen och inladdningseffekten (behöver inte ändras) |
 
 ## Så ändrar du
 

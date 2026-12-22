@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Compétences – Amelie Barré</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <nav>
   <div class="wrap">
-    <a class="logo" href="index.html">Amelie Barré</a>
+    <a class="logo" href="index.html"><span>AB</span>Amelie Barré</a>
     <ul>
       <li><a href="index.html">Accueil</a></li>
       <li><a href="parcours.html">Parcours</a></li>
@@ -22,66 +22,82 @@
   </div>
 </nav>
 
-<main class="wrap">
+<header class="page-head grid-bg">
+  <div class="wrap">
+    <div class="eyebrow">Compétences</div>
+    <h1>Outils, langues<br>&amp; qualités</h1>
+  </div>
+</header>
 
-  <header class="page-head">
-    <div class="label">Compétences</div>
-    <h1>Compétences</h1>
-  </header>
-
-  <!-- VERKTYG – ny: kopiera en <div class="chip">...</div> -->
-  <section>
-    <h2>Outils techniques</h2>
+<!-- VERKTYG – nytt: kopiera en <div class="chip">...</div> -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Technique</div>
+    <h2>Outils</h2>
     <div class="chips">
-      <div class="chip">LTspice <span>simulation de circuits</span></div>
-      <div class="chip">KiCad <span>conception PCB</span></div>
-      <div class="chip">VHDL <span>électronique numérique</span></div>
-      <div class="chip">LabVIEW <span>instrumentation</span></div>
-      <div class="chip">Python <span>programmation</span></div>
-      <div class="chip">LaTeX <span>rédaction scientifique</span></div>
+      <div class="chip reveal">LTspice<span>Simulation de circuits</span></div>
+      <div class="chip reveal">KiCad<span>Conception PCB</span></div>
+      <div class="chip reveal">VHDL<span>Électronique numérique</span></div>
+      <div class="chip reveal">LabVIEW<span>Instrumentation</span></div>
+      <div class="chip reveal">Python<span>Programmation</span></div>
+      <div class="chip reveal">LaTeX<span>Rédaction scientifique</span></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- SPRÅK – ändra width (%) för att ändra stapelns längd -->
-  <section>
+<!-- SPRÅK – ändra width (%) för att ändra stapelns längd -->
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">International</div>
     <h2>Langues</h2>
-    <div class="lang"><span>Suédois</span><div class="bar"><i style="width:100%"></i></div><span class="lvl">natif</span></div>
-    <div class="lang"><span>Anglais</span><div class="bar"><i style="width:95%"></i></div><span class="lvl">C2</span></div>
-    <div class="lang"><span>Français</span><div class="bar"><i style="width:80%"></i></div><span class="lvl">C1</span></div>
-    <div class="lang"><span>Espagnol</span><div class="bar"><i style="width:50%"></i></div><span class="lvl">B1</span></div>
-  </section>
+    <div class="langs">
+      <div class="lang reveal"><div class="top">Suédois <span>Natif</span></div><div class="bar"><i style="width:100%"></i></div></div>
+      <div class="lang reveal"><div class="top">Anglais <span>C2</span></div><div class="bar"><i style="width:95%"></i></div></div>
+      <div class="lang reveal"><div class="top">Français <span>C1</span></div><div class="bar"><i style="width:80%"></i></div></div>
+      <div class="lang reveal"><div class="top">Espagnol <span>B1</span></div><div class="bar"><i style="width:50%"></i></div></div>
+    </div>
+  </div>
+</section>
 
-  <!-- EGENSKAPER -->
-  <section>
+<!-- EGENSKAPER -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Savoir-être</div>
     <h2>Qualités</h2>
     <div class="cards">
-      <div class="card"><h3>Résolution de problèmes</h3><p>Démarche analytique et méthodique.</p></div>
-      <div class="card"><h3>De la théorie à la pratique</h3><p>Du calcul au banc de test.</p></div>
-      <div class="card"><h3>Esprit d'équipe</h3><p>Sport collectif et vie militaire.</p></div>
-      <div class="card"><h3>Leadership</h3><p>Sergente, chef de section.</p></div>
+      <div class="card reveal"><h3>Résolution de problèmes</h3><p>Démarche analytique et méthodique.</p></div>
+      <div class="card reveal"><h3>De la théorie à la pratique</h3><p>Du calcul au banc de test.</p></div>
+      <div class="card reveal"><h3>Esprit d'équipe</h3><p>Sport collectif et vie militaire.</p></div>
+      <div class="card reveal"><h3>Leadership</h3><p>Sergente, chef de section.</p></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- INTRESSEN -->
-  <section>
+<!-- INTRESSEN -->
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">Hors études</div>
     <h2>Centres d'intérêt</h2>
     <div class="chips">
-      <div class="chip">Football <span>ancienne entraîneuse</span></div>
-      <div class="chip">Course à pied</div>
-      <div class="chip">Activités de plein air</div>
+      <div class="chip reveal">Football<span>Ancienne entraîneuse</span></div>
+      <div class="chip reveal">Course à pied<span>Sport</span></div>
+      <div class="chip reveal">Activités de plein air<span>Nature</span></div>
     </div>
-  </section>
-
-</main>
+  </div>
+</section>
 
 <footer id="contact">
   <div class="wrap">
-    <h2>Contact</h2>
-    <p><a href="mailto:amelie.barre@etu.toulouse-inp.fr">amelie.barre@etu.toulouse-inp.fr</a></p>
+    <div class="eyebrow">Contact</div>
+    <h2>Discutons ensemble</h2>
     <p>Uppsala, Suède · Toulouse, France</p>
+    <div class="buttons">
+      <a class="btn" href="mailto:amelie.barre@etu.toulouse-inp.fr">amelie.barre@etu.toulouse-inp.fr</a>
+    </div>
     <p class="small">© 2026 Amelie Barré</p>
   </div>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>

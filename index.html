@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Amelie Barré – E-portfolio</title>
+<title>Amelie Barré – Élève-ingénieure en génie électrique</title>
 <meta name="description" content="E-portfolio d'Amelie Barré, élève-ingénieure en génie électrique.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -14,7 +14,7 @@
 <!-- MENY – samma på alla sidor -->
 <nav>
   <div class="wrap">
-    <a class="logo" href="index.html">Amelie Barré</a>
+    <a class="logo" href="index.html"><span>AB</span>Amelie Barré</a>
     <ul>
       <li><a href="index.html" class="active">Accueil</a></li>
       <li><a href="parcours.html">Parcours</a></li>
@@ -24,52 +24,70 @@
   </div>
 </nav>
 
-<main class="wrap">
-
-  <!-- STARTSIDA – rubrik och kort presentation -->
-  <header class="hero">
-    <div class="label">Élève-ingénieure en génie électrique</div>
-    <h1>Amelie Barré</h1>
+<!-- STARTSIDA -->
+<header class="hero grid-bg">
+  <div class="wrap">
+    <div class="pill">Erasmus+ · Toulouse INP – ENSEEIHT</div>
+    <h1>Amelie Barré<br><span class="grad">Génie électrique</span></h1>
     <p class="lead">
-      <strong>Curieuse</strong> et <strong>orientée résolution de problèmes</strong>,
-      j'aime travailler là où <strong>la théorie rencontre la pratique</strong>.
+      <em>Curieuse</em> et <em>orientée résolution de problèmes</em>,
+      j'aime travailler là où la théorie rencontre la pratique.
     </p>
     <div class="buttons">
-      <a class="btn" href="parcours.html">Voir mon parcours</a>
+      <a class="btn" href="parcours.html">Voir mon parcours →</a>
       <a class="btn ghost" href="#contact">Me contacter</a>
     </div>
-  </header>
+  </div>
+  <!-- Signalen ritas av script.js -->
+  <div class="signal"><svg id="signal" viewBox="0 0 2400 160" preserveAspectRatio="none"></svg></div>
+</header>
 
-  <!-- TRE EGENSKAPER – ändra rubrik och text fritt -->
-  <div class="traits">
-    <div class="trait">
-      <div class="num">01</div>
-      <h3>Curieuse</h3>
-      <p>Attirée par les technologies d'avenir et les secteurs innovants.</p>
-    </div>
-    <div class="trait">
-      <div class="num">02</div>
-      <h3>Orientée solutions</h3>
-      <p>Une démarche analytique et méthodique face aux problèmes.</p>
-    </div>
-    <div class="trait">
-      <div class="num">03</div>
-      <h3>Théorie &amp; pratique</h3>
-      <p>Du calcul au banc de test.</p>
+<!-- SIFFROR – ändra fritt -->
+<div class="stats">
+  <div class="stat"><b>4<sup style="font-size:.5em">e</sup></b><span>année d'ingénieur</span></div>
+  <div class="stat"><b>15</b><span>mois comme sergente</span></div>
+  <div class="stat"><b>4</b><span>langues</span></div>
+  <div class="stat"><b>2</b><span>pays d'études</span></div>
+</div>
+
+<!-- TRE EGENSKAPER -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow">En bref</div>
+    <h2>Ce qui me caractérise</h2>
+    <div class="cards">
+      <div class="card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+        <h3>Curieuse</h3>
+        <p>Attirée par les technologies d'avenir et les secteurs innovants, des drones à l'énergie.</p>
+      </div>
+      <div class="card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div>
+        <h3>Orientée solutions</h3>
+        <p>Une démarche analytique et méthodique, forgée en école d'ingénieurs et sur le terrain.</p>
+      </div>
+      <div class="card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 12h4l3-8 6 16 3-8h4"/></svg></div>
+        <h3>Théorie &amp; pratique</h3>
+        <p>Du calcul au banc de test : j'aime voir la théorie prendre forme dans un circuit réel.</p>
+      </div>
     </div>
   </div>
+</section>
 
-</main>
-
-<!-- SIDFOT / KONTAKT – samma på alla sidor -->
+<!-- KONTAKT / SIDFOT – samma på alla sidor -->
 <footer id="contact">
   <div class="wrap">
-    <h2>Contact</h2>
-    <p><a href="mailto:amelie.barre@etu.toulouse-inp.fr">amelie.barre@etu.toulouse-inp.fr</a></p>
+    <div class="eyebrow">Contact</div>
+    <h2>Discutons ensemble</h2>
     <p>Uppsala, Suède · Toulouse, France</p>
+    <div class="buttons">
+      <a class="btn" href="mailto:amelie.barre@etu.toulouse-inp.fr">amelie.barre@etu.toulouse-inp.fr</a>
+    </div>
     <p class="small">© 2026 Amelie Barré</p>
   </div>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>
