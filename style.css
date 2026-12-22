@@ -1,10 +1,15 @@
-/* Färger – ändra här för att byta utseende på hela sidan */
+/* =========================================================
+   FÄRGER – ändra här för att byta utseende på hela sajten
+   ========================================================= */
 :root {
-  --ink: #1c1f24;
-  --muted: #6b7280;
-  --line: #e5e7eb;
-  --accent: #2f5d8a;
-  --bg: #fbfbf9;
+  --bg:      #eef1f4;   /* bakgrund, ljust blågrå */
+  --surface: #ffffff;   /* kort och rutor */
+  --ink:     #1f2a36;   /* huvudtext, mörk blågrå */
+  --muted:   #5c6b7a;   /* sekundär text */
+  --accent:  #4a6580;   /* accentfärg, blågrå */
+  --accent-2:#8ea3b8;   /* ljusare accent */
+  --line:    #d6dde4;   /* linjer */
+  --dark:    #2b3a4a;   /* mörk sektion / sidfot */
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -14,45 +19,131 @@ body {
   color: var(--ink);
   background: var(--bg);
   line-height: 1.6;
-  padding: 5rem 1.5rem;
+  font-size: 16px;
 }
-
-main { max-width: 680px; margin: 0 auto; }
-
-.label {
-  font-size: .8rem;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-  color: var(--accent);
-  font-weight: 500;
-}
-
-h1 {
-  font-family: Fraunces, Georgia, serif;
-  font-weight: 500;
-  font-size: clamp(2.4rem, 8vw, 3.6rem);
-  line-height: 1.05;
-  margin: .6rem 0 1rem;
-}
-
-.intro { font-size: 1.15rem; color: var(--muted); }
-
-section {
-  margin-top: 3.5rem;
-  padding-top: 2rem;
-  border-top: 1px solid var(--line);
-}
-
-h2 {
-  font-family: Fraunces, Georgia, serif;
-  font-weight: 500;
-  font-size: 1.6rem;
-  margin-bottom: 1rem;
-}
-
-article { margin-bottom: 1.5rem; }
-h3 { font-size: 1.05rem; font-weight: 500; }
-article p { color: var(--muted); }
 
 a { color: var(--accent); }
-img { max-width: 100%; border-radius: 6px; margin: .5rem 0; }
+.wrap { max-width: 920px; margin: 0 auto; padding: 0 1.5rem; }
+
+/* ---------- Meny ---------- */
+nav {
+  position: sticky; top: 0; z-index: 10;
+  background: rgba(238, 241, 244, .9);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+nav .wrap {
+  display: flex; align-items: center; justify-content: space-between;
+  height: 60px; gap: 1rem;
+}
+nav .logo {
+  font-family: Fraunces, Georgia, serif; font-size: 1.15rem;
+  color: var(--ink); text-decoration: none; white-space: nowrap;
+}
+nav ul { list-style: none; display: flex; gap: 1.4rem; }
+nav ul a {
+  color: var(--muted); text-decoration: none; font-size: .92rem; font-weight: 500;
+}
+nav ul a:hover, nav ul a.active { color: var(--ink); }
+nav ul a.active { border-bottom: 2px solid var(--accent); padding-bottom: 3px; }
+
+@media (max-width: 640px) {
+  nav .wrap { flex-direction: column; height: auto; padding-top: .7rem; padding-bottom: .7rem; gap: .4rem; }
+  nav ul { gap: 1rem; flex-wrap: wrap; justify-content: center; }
+}
+
+/* ---------- Startsida ---------- */
+.hero { padding: 6rem 0 4rem; }
+.label {
+  font-size: .78rem; letter-spacing: .16em; text-transform: uppercase;
+  color: var(--accent); font-weight: 600;
+}
+h1 {
+  font-family: Fraunces, Georgia, serif; font-weight: 500;
+  font-size: clamp(2.6rem, 8vw, 4.2rem); line-height: 1.05;
+  margin: .7rem 0 1.2rem;
+}
+.lead { font-size: 1.25rem; color: var(--muted); max-width: 36rem; }
+.lead strong { color: var(--ink); font-weight: 500; }
+
+.buttons { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2rem; }
+.btn {
+  display: inline-block; padding: .7rem 1.3rem; border-radius: 999px;
+  font-weight: 500; font-size: .95rem; text-decoration: none;
+  background: var(--accent); color: #fff;
+}
+.btn.ghost { background: transparent; color: var(--accent); border: 1.5px solid var(--accent-2); }
+
+.traits {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem; padding-bottom: 5rem;
+}
+.trait {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: 14px; padding: 1.5rem;
+}
+.trait .num { font-family: Fraunces, Georgia, serif; color: var(--accent-2); font-size: 1.4rem; }
+.trait h3 { font-size: 1.05rem; font-weight: 600; margin: .3rem 0 .4rem; }
+.trait p { color: var(--muted); font-size: .95rem; }
+
+/* ---------- Undersidor ---------- */
+.page-head { padding: 4.5rem 0 2rem; }
+.page-head h1 { font-size: clamp(2.2rem, 6vw, 3rem); margin-bottom: .6rem; }
+.page-head p { color: var(--muted); font-size: 1.1rem; }
+
+section { padding: 1.5rem 0 3rem; }
+h2 {
+  font-family: Fraunces, Georgia, serif; font-weight: 500; font-size: 1.6rem;
+  margin-bottom: 1.4rem;
+}
+
+/* Tidslinje (utbildning, erfarenhet) */
+.timeline { border-left: 2px solid var(--line); margin-left: .4rem; }
+.item { position: relative; padding: 0 0 2rem 1.6rem; }
+.item::before {
+  content: ""; position: absolute; left: -7px; top: .45rem;
+  width: 12px; height: 12px; border-radius: 50%;
+  background: var(--bg); border: 2px solid var(--accent);
+}
+.item .when { font-size: .82rem; color: var(--accent); font-weight: 600; letter-spacing: .03em; }
+.item h3 { font-size: 1.1rem; font-weight: 600; margin: .15rem 0; }
+.item .where { color: var(--muted); font-size: .93rem; }
+.item p { margin-top: .4rem; font-size: .97rem; }
+.badge {
+  display: inline-block; font-size: .75rem; font-weight: 600;
+  background: var(--accent); color: #fff; border-radius: 999px;
+  padding: .1rem .6rem; margin-top: .5rem;
+}
+
+/* Kort (projekt, kompetenser) */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+.card {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: 14px; padding: 1.5rem;
+}
+.card h3 { font-size: 1.08rem; font-weight: 600; margin-bottom: .4rem; }
+.card p { color: var(--muted); font-size: .95rem; }
+.card .tag {
+  display: inline-block; font-size: .75rem; color: var(--accent);
+  font-weight: 600; text-transform: uppercase; letter-spacing: .08em; margin-bottom: .5rem;
+}
+
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+.chip {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: 999px; padding: .4rem .9rem; font-size: .92rem;
+}
+.chip span { color: var(--muted); font-size: .82rem; margin-left: .3rem; }
+
+/* Språknivåer */
+.lang { display: grid; grid-template-columns: 7rem 1fr 3rem; align-items: center; gap: .8rem; margin-bottom: .7rem; }
+.bar { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--accent); border-radius: 3px; }
+.lang .lvl { color: var(--muted); font-size: .88rem; text-align: right; }
+
+/* ---------- Sidfot ---------- */
+footer { background: var(--dark); color: #c9d3dd; padding: 3rem 0; margin-top: 2rem; }
+footer h2 { color: #fff; font-size: 1.4rem; margin-bottom: .8rem; }
+footer a { color: #fff; }
+footer p { font-size: .95rem; }
+footer .small { margin-top: 1.5rem; font-size: .8rem; color: #8ea3b8; }

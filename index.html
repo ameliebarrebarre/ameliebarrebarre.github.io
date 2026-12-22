@@ -4,34 +4,72 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Amelie Barré – E-portfolio</title>
+<meta name="description" content="E-portfolio d'Amelie Barré, élève-ingénieure en génie électrique.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
 
-  <!-- ===== EN-TÊTE / RUBRIK ===== -->
-  <header>
-    <div class="label">E-portfolio</div>
+<!-- MENY – samma på alla sidor -->
+<nav>
+  <div class="wrap">
+    <a class="logo" href="index.html">Amelie Barré</a>
+    <ul>
+      <li><a href="index.html" class="active">Accueil</a></li>
+      <li><a href="parcours.html">Parcours</a></li>
+      <li><a href="projets.html">Projets</a></li>
+      <li><a href="competences.html">Compétences</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <!-- STARTSIDA – rubrik och kort presentation -->
+  <header class="hero">
+    <div class="label">Élève-ingénieure en génie électrique</div>
     <h1>Amelie Barré</h1>
-    <p class="intro">Je suis étudiante en école d'ingénieurs, spécialité génie électrique.</p>
+    <p class="lead">
+      <strong>Curieuse</strong> et <strong>orientée résolution de problèmes</strong>,
+      j'aime travailler là où <strong>la théorie rencontre la pratique</strong>.
+    </p>
+    <div class="buttons">
+      <a class="btn" href="parcours.html">Voir mon parcours</a>
+      <a class="btn ghost" href="#contact">Me contacter</a>
+    </div>
   </header>
 
-  <!-- ===== SEKTIONER =====
-       Kopiera blocket nedan (allt mellan <section> och </section>),
-       klistra in det här och ändra rubrik och text.
-
-  <section>
-    <h2>Projets</h2>
-    <article>
-      <h3>Titre du projet</h3>
-      <p>Description du projet.</p>
-    </article>
-  </section>
-
-  -->
+  <!-- TRE EGENSKAPER – ändra rubrik och text fritt -->
+  <div class="traits">
+    <div class="trait">
+      <div class="num">01</div>
+      <h3>Curieuse</h3>
+      <p>Attirée par les technologies d'avenir et les secteurs innovants.</p>
+    </div>
+    <div class="trait">
+      <div class="num">02</div>
+      <h3>Orientée solutions</h3>
+      <p>Une démarche analytique et méthodique face aux problèmes.</p>
+    </div>
+    <div class="trait">
+      <div class="num">03</div>
+      <h3>Théorie &amp; pratique</h3>
+      <p>Du calcul au banc de test.</p>
+    </div>
+  </div>
 
 </main>
+
+<!-- SIDFOT / KONTAKT – samma på alla sidor -->
+<footer id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p><a href="mailto:amelie.barre@etu.toulouse-inp.fr">amelie.barre@etu.toulouse-inp.fr</a></p>
+    <p>Uppsala, Suède · Toulouse, France</p>
+    <p class="small">© 2026 Amelie Barré</p>
+  </div>
+</footer>
+
 </body>
 </html>
