@@ -58,7 +58,8 @@ nav ul a.active { color: var(--bg); background: var(--accent); }
 
 @media (max-width: 680px) {
   nav .wrap { flex-direction: column; height: auto; padding-top: .7rem; padding-bottom: .7rem; gap: .5rem; }
-  nav ul a { padding: .35rem .65rem; font-size: .85rem; }
+  nav ul { flex-wrap: wrap; justify-content: center; row-gap: .35rem; }
+  nav ul a { padding: .35rem .65rem; font-size: .85rem; white-space: nowrap; display: inline-block; }
 }
 
 /* ---------- Oscilloskop-rutnät (bakgrund) ---------- */
