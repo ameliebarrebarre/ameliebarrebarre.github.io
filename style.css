@@ -231,3 +231,7 @@ footer .small { margin-top: 3rem; font-size: .8rem; color: var(--steel); }
   .reveal { opacity: 1; transform: none; }
   .pill::before { animation: none; }
 }
+
+/* CV-länken i menyn */
+nav ul a.nav-cv { color: var(--accent-2); border: 1px solid rgba(127, 178, 229, .35); }
+nav ul a.nav-cv:hover { background: var(--accent); color: var(--bg); }

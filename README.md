@@ -12,6 +12,7 @@ Sidan ligger på **https://ameliebarrebarre.github.io**
 | `competences.html` | Outils, langues, qualités, intérêts |
 | `style.css` | Färger och utseende för alla sidor |
 | `script.js` | Inladdningseffekten när man scrollar (behöver inte ändras) |
+| `cv.pdf` | Ditt CV – byt ut filen med samma namn för att uppdatera det |
 | `wave.svg` | Bilden med sinus- och fyrkantsvågen på startsidan |
 
 ## Så ändrar du
